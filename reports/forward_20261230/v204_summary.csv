@@ -1,0 +1,7 @@
+﻿name,leverage,limit,cost,lag,risk,final,return_pct,mdd_pct,worst_day_pct,breaches,halts,liquidations,insolvent,max_exposure,trades,per_day,net_avg,pf,win_pct,full_months,monthly_geo,months_20,loss_months,skipped_gaps,gross,fees,slippage,funding,missing_rate_cost,net,gaps,closed_roundtrips,marked_at_cutoff,best5_usdt
+fixed20_20bp,3,0.03,0.002,1,0.01,100,0.0,0.0,0.0,0,0,0,False,0.0,0,0.0,,,,0,,0,0,0,0,0,0,0,0,0,0,0,0,0
+fixed20_35bp,3,0.03,0.0035,1,0.01,100,0.0,0.0,0.0,0,0,0,False,0.0,0,0.0,,,,0,,0,0,0,0,0,0,0,0,0,0,0,0,0
+fixed20_70bp,3,0.03,0.007,1,0.01,100,0.0,0.0,0.0,0,0,0,False,0.0,0,0.0,,,,0,,0,0,0,0,0,0,0,0,0,0,0,0,0
+isolated_20bp,3,0.03,0.002,1,0.01,100,0.0,0.0,0.0,0,0,0,False,0.0,0,0.0,,,,0,,0,0,0,0,0,0,0,0,0,0,0,0,0
+isolated_35bp,3,0.03,0.0035,1,0.01,100,0.0,0.0,0.0,0,0,0,False,0.0,0,0.0,,,,0,,0,0,0,0,0,0,0,0,0,0,0,0,0
+isolated_70bp,3,0.03,0.007,1,0.01,100,0.0,0.0,0.0,0,0,0,False,0.0,0,0.0,,,,0,,0,0,0,0,0,0,0,0,0,0,0,0,0

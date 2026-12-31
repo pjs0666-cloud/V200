@@ -1,0 +1,47 @@
+{
+  "base": {
+    "start": "2026-12-05",
+    "end": "2026-12-30",
+    "days": 26,
+    "net_return_pct": 9.679503840973183,
+    "daily_close_mdd_pct": 13.818949331232666,
+    "hit_days": 4,
+    "loss_days": 11,
+    "worst_day_pct": -10.065784330859495,
+    "longest_target_month_streak": 0,
+    "numerical_gate": false,
+    "months": {
+      "2026-12": {
+        "days": 26,
+        "hit_days": 4,
+        "complete": false,
+        "return_pct": 9.67950384097318,
+        "target_met": false
+      }
+    }
+  },
+  "stress": {
+    "start": "2026-12-05",
+    "end": "2026-12-30",
+    "days": 26,
+    "net_return_pct": 0.4809391639667666,
+    "daily_close_mdd_pct": 14.370751555081762,
+    "hit_days": 2,
+    "loss_days": 11,
+    "worst_day_pct": -10.330662560424242,
+    "longest_target_month_streak": 0,
+    "numerical_gate": false,
+    "months": {
+      "2026-12": {
+        "days": 26,
+        "hit_days": 2,
+        "complete": false,
+        "return_pct": 0.48093916396676484,
+        "target_met": false
+      }
+    }
+  },
+  "paired_numerical_gate": false,
+  "deployment": "BLOCKED",
+  "reason": "Independent provenance, intraday drawdown, actual funding, liquidation and execution checks require separate evidence."
+}

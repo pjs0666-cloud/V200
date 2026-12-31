@@ -1,0 +1,26 @@
+[
+  {
+    "name": "V203_OKX_Forward.zip",
+    "sha256": "84b0c2f4f0c5e601a9c7cb836fe722f10381f6e4fbbf7259750368c85ca38c1e",
+    "bytes": 25602141,
+    "source": "materialized library original; unmodified"
+  },
+  {
+    "name": "V204_OKX_Entry_Tests.zip",
+    "sha256": "bda01654b1278d1d639097a60cb3cdd05549e4b6f3acb9b0c432a7b84c04ec24",
+    "bytes": 22182298,
+    "source": "materialized library original; unmodified"
+  },
+  {
+    "name": "V205_OKX_Intraday.zip",
+    "sha256": "10982f08fd1886a159872437f73961dabb5315bdf5c251242d9ea820ead17966",
+    "bytes": 39628103,
+    "source": "materialized library original; unmodified"
+  },
+  {
+    "name": "V245A_OKX_Research.zip",
+    "sha256": "bb603c27d0fe10cdbce97bdcbf4ed240808696d9c6d1ba3b35b1519fed10df99",
+    "bytes": 52306484,
+    "source": "materialized library original; unmodified"
+  }
+]

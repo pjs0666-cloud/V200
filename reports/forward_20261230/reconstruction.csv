@@ -1,0 +1,16 @@
+day_utc8,symbol,completed_5m,prior_5m,matched_hourly,funding_rows,source
+2026-12-26,BTC,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-27,BTC,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-28,BTC,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-29,BTC,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-30,BTC,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-26,ETH,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-27,ETH,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-28,ETH,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-29,ETH,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-30,ETH,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-26,SOL,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-27,SOL,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-28,SOL,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-29,SOL,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
+2026-12-30,SOL,288,12,25,3,user-supplied 5m zip and hourly CSV; reconstructed
