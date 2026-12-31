@@ -1,0 +1,10 @@
+# Signed trade flow — initial diagnostic
+User-provided SEND_trades_2026-12-01_2026-12-31_BTC-ETH-SOL.zip SHA256 f1fb14bc313bef6b269e0f4866bdc21f64fed654a684cb00bbf910a9ac52fb6d. CRC and all 90 CSV hashes passed, 129600 continuous one-minute rows, no duplicate minutes, nulls or timestamp bounds violations. Reported trade count sums: BTC 218394984, ETH 184505684, SOL 31314978. Raw trade IDs and raw archive hashes cannot be independently verified from aggregate upload. 30 archive dates per symbol; Dec 31 archive missing for all three. UTC Nov 30 16:00–Dec 30 15:59 inclusive (KST Dec 1 01:00–Dec 31 00:59). Size units are contracts, not USD; normalized per-symbol flow only. No complete independent KST month.
+Initial fixed ridge diagnostic: price/volatility/activity features vs same plus signed contract, count and price-times-contract imbalance over 5/15/60m; daily refit previous 10 days with label purge, completed-minute features, entry delayed 1 minute, exit at next hour, 6 feature-prefix checks. 18 KST days Dec 12–29, threshold 0.36%, strongest symbol per hour, 50% margin allocation, 1x/2x. Base round-trip estimated fee/slippage/funding reserve 0.15%, stress 0.33%; 3% daily stop after completed trade. Eight runs.
+|Mode|L|Base net %|Stress net %|Signals|Base close MDD %|
+|---|---:|---:|---:|---:|---:|
+|Price|1|-1.6999|-2.2310|6|2.0624|
+|Price|2|-3.4027|-4.4474|6|4.0968|
+|Price+flow|1|-0.4905|-1.7375|14|1.6070|
+|Price+flow|2|-1.0129|-3.4803|14|3.1981|
+Selected signed gross mean price -0.4160%, price+flow +0.0822%; sparse sample, below assumed base/stress cost. Overall forecast correlations both negative. No hit days. No actual funding settlement, intrahour liquidation or executable quote validation. Neither monthly 20% development nor original final criterion validated. Local source /mnt/data/V200_signed_flow/audit.py and CSV results; no raw user data uploaded. Next use more dates and pre-specified signal tests; do not claim independent or profitable results. No live orders, main unchanged.
