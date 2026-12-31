@@ -1,0 +1,11 @@
+# Funding feature ablation — research only, rejected
+Executed on 11 previously used hourly datasets; 60 completed KST days 2026-11-01 through 2026-12-30, only one full month. No independent data. Compare ridge regression with lagged price-only inputs against same architecture plus last observed funding, lagged changes and 24/72-hour sums. Training uses preceding 30 days, weekly refit, labels purged four hours before each refit. Fixed forecast threshold 0.36%, four-hour holds, up to three positions, 60% initial margin cap, 1x/2x. Funding timestamps matched assumed UTC settlement schedules within input coverage. No new information or independently verified timestamp semantics.
+
+| Features | L | Base net % | Stress net % | Base MDD proxy % | Base maximum full-month +5% days |
+|---|---:|---:|---:|---:|---:|
+| Price | 1 | -20.5654 | -33.8919 | 28.9898 | 1 |
+| Price | 2 | -45.9214 | -58.3224 | 52.1277 | 1 |
+| Price + funding | 1 | -23.8948 | -37.9362 | 27.9083 | 1 |
+| Price + funding | 2 | -44.2729 | -58.8524 | 45.9878 | 1 |
+
+All eight runs completed; all four paired numerical acceptance gates false. Six feature prefix checks, two future-label perturbation tests and four existing acceptance unit tests passed. Funding features increased signal count but did not improve realized before-fee signed return within either test month: November price-only 0.1724%, price+funding 0.1535%; December -0.2025% vs -0.2534%. Neither exceeds round-trip stress fee 0.30%. All portfolio gross PnL negative. No actual exchange execution validation: fractional sizes, hourly extremes, next-open stops, 1% maintenance margin proxy; 0.07%/0.15% fee/slippage per side, adverse funding for stress. Zero simulated liquidation proxy events does not prove safety. Exact original safe/return-focus files were not located in the current working root; no original removed. Local source and aggregate results committed at 8fd8decb21e8899de1803a3ed6195f5d82240900; remote branch contains report only. Main unchanged. Reproduce locally: python research/funding_feature_audit.py --root /path/to/hourly_csv --out /path/to/results. No raw data or secrets uploaded; no live orders. Do not repeat fixed ablation without new evidence. Prioritize genuine new point-in-time order-flow/OI/mark data or a new independently justified signal.
