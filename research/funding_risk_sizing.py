@@ -47,7 +47,7 @@ def run(m,L,stress,mode,target_vol=None):
     def mark(p):return bal+float(q@(p-entry))
     def close(p):
         nonlocal bal,gross_pnl,fees,trades
-        pnl=float(q@(p-entry)); f=float(abs(q*p).sum()*fee); bal+=pnl-f;gross_pnl+=pnl; fees+=f;trades+=int(np.count_nonzero(q));q[:]=0;entry[:]=0
+        pnl=float(q@(p-entry)); f=float(abs(q*p).sum()*fee); bal+=pnl-f; gross_pnl+=pnl;fees+=f;trades+=int(np.count_nonzero(q));q[:]=0;entry[:]=0
     for i in range(i0,i1+1):
         t=m.index[i]; op=O[i]; rates=F[i]; event=np.isfinite(rates)
         # Settlement at hourly boundary before reallocation; boundary costs booked to preceding day.
