@@ -1,0 +1,13 @@
+# Cross-asset linked swap proxy ablation — research only
+Executed 12 runs, comparing price baseline, price + proxy, price + funding + proxy. Existing 11 crypto hourly datasets and six OKX linked-swap proxies XAU/XAG/NVDA/MU/SNDK/SOXL, aligned without imputation. These are not underlying cash-market prices or cross-venue data. Lagged commodity and tech basket returns, spread and BTC-relative returns over 1/4/12/24/72 hours. Same fixed training, 4h label purge, 0.36% forecast threshold, fee/funding model, portfolio simulator and 60 KST days (Nov 1–Dec 30 2026) as funding-feature ablation. One complete month; reused data, independent=false. Nine feature-prefix checks, three future-label perturbation checks and four acceptance unit tests passed.
+
+| Features | L | Base net % | Stress net % | Base MDD proxy % | Base max monthly +5% days |
+|---|---:|---:|---:|---:|---:|
+| Price |1|-20.5654|-33.8919|28.9898|1|
+| Price |2|-45.9214|-58.3224|52.1277|1|
+| Price + proxy |1|-31.3152|-43.0761|33.3941|1|
+| Price + proxy |2|-56.4840|-69.5166|59.0542|3|
+| Price + funding + proxy |1|-33.3826|-47.1580|36.3807|0|
+| Price + funding + proxy |2|-60.6799|-68.9481|64.1137|0|
+
+All six pairs rejected; all gross PnL negative. Before-fee realized return per selected signal in November/December: price +0.1724%/-0.2025%; price+proxy -0.0192%/-0.1207%; price+funding+proxy -0.0155%/-0.1686%. No proxy liquidation flags, not evidence of execution safety. Fractional sizing, hourly extrema, next-open stops and assumed UTC funding settlement semantics limit validity. No new external dataset downloaded. Reviewed https://github.com/binance/binance-public-data and https://www.okx.com/historical-data for public data collection. Actual curl request to https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-11.zip failed with DNS resolution error. No Firecrawl authenticated connector available. Do not substitute price proxies for actual order flow/OI. Await or obtain genuinely new public historical trade-direction, OI and cross-venue series; do not repeat fixed proxy ablation. Local branch commit 128c8dade234f902eeaf30162b09f10003c07707 includes executed source, input hashes, summary and acceptance audit; remote report only. Reproduce: python research/crossasset_proxy/proxy_audit.py --root /path/to/hourly_csv --out /path/to/results. Main unchanged, no raw data/credentials uploaded, no real orders.
