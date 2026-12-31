@@ -1,0 +1,201 @@
+{
+  "base": {
+    "start": "2026-01-01",
+    "end": "2026-12-30",
+    "days": 364,
+    "net_return_pct": 23.24402586618291,
+    "daily_close_mdd_pct": 19.041569842937488,
+    "hit_days": 3,
+    "loss_days": 187,
+    "worst_day_pct": -5.318779028786603,
+    "longest_target_month_streak": 0,
+    "numerical_gate": false,
+    "months": {
+      "2026-01": {
+        "days": 31,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": 8.773504832498414,
+        "target_met": false
+      },
+      "2026-02": {
+        "days": 28,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": 0.12720632642631013,
+        "target_met": false
+      },
+      "2026-03": {
+        "days": 31,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": -9.282109233852276,
+        "target_met": false
+      },
+      "2026-04": {
+        "days": 30,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": 2.9171150308772376,
+        "target_met": false
+      },
+      "2026-05": {
+        "days": 31,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": 0.6428657431569063,
+        "target_met": false
+      },
+      "2026-06": {
+        "days": 30,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": -5.239147936048727,
+        "target_met": false
+      },
+      "2026-07": {
+        "days": 31,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": -2.4657491886183824,
+        "target_met": false
+      },
+      "2026-08": {
+        "days": 31,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": 6.351268602439242,
+        "target_met": false
+      },
+      "2026-09": {
+        "days": 30,
+        "hit_days": 1,
+        "complete": true,
+        "return_pct": 1.3612193179561416,
+        "target_met": false
+      },
+      "2026-10": {
+        "days": 31,
+        "hit_days": 1,
+        "complete": true,
+        "return_pct": 11.734333060201596,
+        "target_met": false
+      },
+      "2026-11": {
+        "days": 30,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": 5.049605147002989,
+        "target_met": false
+      },
+      "2026-12": {
+        "days": 30,
+        "hit_days": 1,
+        "complete": false,
+        "return_pct": 2.9782333718417098,
+        "target_met": false
+      }
+    }
+  },
+  "stress": {
+    "start": "2026-01-01",
+    "end": "2026-12-30",
+    "days": 364,
+    "net_return_pct": 16.911558877582493,
+    "daily_close_mdd_pct": 20.663132412801065,
+    "hit_days": 3,
+    "loss_days": 189,
+    "worst_day_pct": -5.330685211091735,
+    "longest_target_month_streak": 0,
+    "numerical_gate": false,
+    "months": {
+      "2026-01": {
+        "days": 31,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": 8.433703352627319,
+        "target_met": false
+      },
+      "2026-02": {
+        "days": 28,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": -0.26780622362494455,
+        "target_met": false
+      },
+      "2026-03": {
+        "days": 31,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": -9.78069674700308,
+        "target_met": false
+      },
+      "2026-04": {
+        "days": 30,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": 2.6148779317205717,
+        "target_met": false
+      },
+      "2026-05": {
+        "days": 31,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": 0.1824125173542468,
+        "target_met": false
+      },
+      "2026-06": {
+        "days": 30,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": -5.6210030592439235,
+        "target_met": false
+      },
+      "2026-07": {
+        "days": 31,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": -2.957823107743507,
+        "target_met": false
+      },
+      "2026-08": {
+        "days": 31,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": 5.780726235317357,
+        "target_met": false
+      },
+      "2026-09": {
+        "days": 30,
+        "hit_days": 1,
+        "complete": true,
+        "return_pct": 0.836367935587834,
+        "target_met": false
+      },
+      "2026-10": {
+        "days": 31,
+        "hit_days": 1,
+        "complete": true,
+        "return_pct": 11.226816240022174,
+        "target_met": false
+      },
+      "2026-11": {
+        "days": 30,
+        "hit_days": 0,
+        "complete": true,
+        "return_pct": 4.737017318088688,
+        "target_met": false
+      },
+      "2026-12": {
+        "days": 30,
+        "hit_days": 1,
+        "complete": false,
+        "return_pct": 2.42056489171385,
+        "target_met": false
+      }
+    }
+  },
+  "paired_numerical_gate": false,
+  "deployment": "BLOCKED",
+  "reason": "Independent provenance, intraday drawdown, actual funding, liquidation and execution checks require separate evidence."
+}

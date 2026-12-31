@@ -1,0 +1,104 @@
+[
+  {
+    "name": "ANTHROPIC-USDT-SWAP.csv",
+    "bytes": 284809,
+    "sha256": "6a6112dc93b7b30972d3e0b44e8ee03ac5fcf1a2531c3976bb311e734b2fcd06"
+  },
+  {
+    "name": "BTC-USDT-SWAP.csv",
+    "bytes": 974871,
+    "sha256": "b998df4abb8933fe40f985206fb85aa32ef1d31a45e580cd23d58b9cc626ab37"
+  },
+  {
+    "name": "DOGE-USDT-SWAP.csv",
+    "bytes": 946152,
+    "sha256": "0bdb4f0c24cc92444a731592460427fa44bf6c780254a8b4b98e5dabe37e951a"
+  },
+  {
+    "name": "ETH-USDT-SWAP.csv",
+    "bytes": 940604,
+    "sha256": "c9ed628526996a97765a43840a3de43b9cfc4dec44cf7e2228dbea7a026053d3"
+  },
+  {
+    "name": "HOME-USDT-SWAP.csv",
+    "bytes": 748171,
+    "sha256": "d8ea5fbbc26a5835a5311d5ac4ad1e5c6410ee1db3557d6ac5222d05ba3e7c0c"
+  },
+  {
+    "name": "HYPE-USDT-SWAP.csv",
+    "bytes": 801569,
+    "sha256": "4eee79601f999fce161712fa22bbec14d004d1de4250ad91afd1960ae6535e63"
+  },
+  {
+    "name": "MU-USDT-SWAP.csv",
+    "bytes": 366686,
+    "sha256": "3cc938e9f9a2d7a811cbec122bce59de5e963ba8f72e8c55768e84be7ab16c24"
+  },
+  {
+    "name": "NEAR-USDT-SWAP.csv",
+    "bytes": 811318,
+    "sha256": "949f6508dbdb9b613698ec91a2a2c6b6500a8370c404d0015f1441415fb09a07"
+  },
+  {
+    "name": "NVDA-USDT-SWAP.csv",
+    "bytes": 362128,
+    "sha256": "03d900b5fb0301c3e71ea19dfeddb77b9c120d4cd5b6de7042318d1c9399e49c"
+  },
+  {
+    "name": "PEPE-USDT-SWAP.csv",
+    "bytes": 1108678,
+    "sha256": "01996a8e546e43b5fdd60bf3d3f32e51d804575dba3fd98f3c96a531320ebf2a"
+  },
+  {
+    "name": "SNDK-USDT-SWAP.csv",
+    "bytes": 366858,
+    "sha256": "320ed0e0c5e583949dbe008ab7c08e4ad4c015b002eeee8cda6fee780f5db2cd"
+  },
+  {
+    "name": "SOL-USDT-SWAP.csv",
+    "bytes": 850948,
+    "sha256": "661133bb4469c330b31edb7fa8addb0e1ecd5aa1090bd4a4cda06f772055fa38"
+  },
+  {
+    "name": "SOXL-USDT-SWAP.csv",
+    "bytes": 262829,
+    "sha256": "8ccbe04b1c631ab53c6687f22ed422e0989392df21811de972f80ec2603b8af2"
+  },
+  {
+    "name": "SPCX-USDT-SWAP.csv",
+    "bytes": 285707,
+    "sha256": "88d7b0a362ad5ceef4fd568a0febe32e8efe6b454b7e536ccbed45805e82e1a1"
+  },
+  {
+    "name": "STRK-USDT-SWAP.csv",
+    "bytes": 915475,
+    "sha256": "ab036029e19f378c1033b4de383bf51c7f61a47ae925f09d3133083082ddae2f"
+  },
+  {
+    "name": "XAG-USDT-SWAP.csv",
+    "bytes": 372525,
+    "sha256": "3adfbe7324424d28582586d9fc0103d17a601d323e2824513370d963e925b755"
+  },
+  {
+    "name": "XAU-USDT-SWAP.csv",
+    "bytes": 760016,
+    "sha256": "0a176a2e0b9621b44890f91b22200635b800477f18319281c03de41a15bc6023"
+  },
+  {
+    "name": "XRP-USDT-SWAP.csv",
+    "bytes": 869635,
+    "sha256": "834109ed896471c9ae2e2a40faeee92d5573e18e30e343fc200c8db4d46f4428"
+  },
+  {
+    "name": "ZEC-USDT-SWAP.csv",
+    "bytes": 508791,
+    "sha256": "8bfd46af9a40a4d48a7b47a73b49bcf05428375fac08dfedb4c0bee724af1c16"
+  },
+  {
+    "name": "HBAR-USDT-SWAP_5m.zip",
+    "bytes": 18971452,
+    "sha256": "dba13d316f8b274d9a7d88a67390151b5aa81865b0b106198de826a4bea834c6",
+    "five_minute_csv_members": 100,
+    "zip_crc_ok": true
+  }
+]

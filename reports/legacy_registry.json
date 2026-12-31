@@ -1,0 +1,267 @@
+[
+  {
+    "name": "V200_archive_collect.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "b0a6f36f1c7ce444ac46d6ae05f02f19ade8857933abc21466eb23e8249ed927"
+  },
+  {
+    "name": "V200_daily_target.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "fce05639178ba1c42e72102a4da21d110c1413855171e234c56072b832070175"
+  },
+  {
+    "name": "V200_direction_check.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "e818167e54a6c42dfac47a8fb9eb7da64ab49697d48eb6630e0feef76b89e5dd"
+  },
+  {
+    "name": "V200_ensemble_research.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "39b3b3155746294c284ec7ce1d6079691ac6080e95c20be880a926dfa6007ceb"
+  },
+  {
+    "name": "V200_fixed_validation.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "9a6dc13eb6e46ce9b3c451d24af9df6364e447c677332df2d269e253730d950b"
+  },
+  {
+    "name": "V200_liquidity_research.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "359af0c3ad97886e623f618abc75ea45368cbd6db8e5aa51de056c431d324b2a"
+  },
+  {
+    "name": "V200_liquidity_v2.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "b768888088014ef7e2d1ef9c0d1aa32bd8dc332b31018e8bfc3460ee45810da6"
+  },
+  {
+    "name": "V200_liquidity_v3.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "ebca2c6f2c7be80b0acea113116468ee51bf2a5bd653078ccc35e464031d664c"
+  },
+  {
+    "name": "V200_liquidity_v4.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "3edf1d06d8d2ccafc8a20a76885a452ba1eb6ce5b416907ee74da444a62219e2"
+  },
+  {
+    "name": "V200_long_horizon_check.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "36236abf706a9760b40f52a37790c9b336770f01a1e0a9c128d6a51f66175ea6"
+  },
+  {
+    "name": "V200_market_v10.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "ecf3a8ce8ae6f95313c9238721897fc6e445c7e750dc4d9353209db334c5459e"
+  },
+  {
+    "name": "V200_market_v11.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "afc5e6f4a3467698d73b510fbcf11f19990dabb643d53e1dc05dbc99e1b539e9"
+  },
+  {
+    "name": "V200_market_v12.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "4dca80d72bc32fd5cee8a3cb5b97a02ce1cc742dfbef1bae27684a705ca4e376"
+  },
+  {
+    "name": "V200_market_v13.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "c58e8bee0eee212e38e6b4a3b27abd37dad6ad6d9321a432d2d49ae32f0daaff"
+  },
+  {
+    "name": "V200_market_v14.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "23f81c818a150a4f1d51677dd6129ba0673090c89b33a4f9dc7bcb5d03218746"
+  },
+  {
+    "name": "V200_market_v15.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "e9e237b1ff993b6cd0cfb988fb07ba89d6a1ad5187e83eb7a5fe885cc5a53d54"
+  },
+  {
+    "name": "V200_market_v16.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "793a0b8be2905492535ab479b673b9a710cf98406c51bdcd3e0592625ead45ee"
+  },
+  {
+    "name": "V200_market_v17.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "a5f8596993dab8db58ae6414211e4600f72aa75ac9873f72adf2b06c80de090a"
+  },
+  {
+    "name": "V200_market_v18.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "6077400077b19652a76cf7c46da1708517db3c1ea10ef2e16adb8372820651b4"
+  },
+  {
+    "name": "V200_market_v19.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "bbbcb9d6b0dafced91c65c5c9a8a9cf7447f192e7ee727883400e1e8d503ba36"
+  },
+  {
+    "name": "V200_market_v20.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "9b3829c374adddb17d8e3e28ab86464fe41ca0a5515596b056b15dda1bf089c8"
+  },
+  {
+    "name": "V200_market_v21.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "c02f52fe62fe3ae0ee7dea485c8539d6f06e23103cead673c22c83e8e886852c"
+  },
+  {
+    "name": "V200_market_v22.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "0b4e47084a22e078f444b189cda4cf3c23901a5be95f97d035378240fd7d295f"
+  },
+  {
+    "name": "V200_market_v23.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "3c27ae66e6c64ef4f475c4e447da80825dc0ebbdefe76cb64350bace291e675d"
+  },
+  {
+    "name": "V200_market_v24.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "ec5335475a320ab60a56c84e145e9368e405340c99d3180452c15d9736c3d1b2"
+  },
+  {
+    "name": "V200_market_v25.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "a853e381d7887b99f9c1df38dc8173659c352fcbf07fb96fa0bff99c370f4c48"
+  },
+  {
+    "name": "V200_market_v26.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "e6ee18055cca80d45011b0a5df5bf05ab95d6a4b50e117c28db5ecae45f6fe00"
+  },
+  {
+    "name": "V200_market_v27.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "61df1c370c567fbcfb6ea882d50a6ec384c04ad7b715ec042d7e99c329896ecf"
+  },
+  {
+    "name": "V200_market_v28.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "79ccc1c6e1af76a590e6b130e5028effc10e30e316e99672a04aad7585b7f935"
+  },
+  {
+    "name": "V200_market_v29.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "c622a225c753c556b98fed11b957fa2ca3438c055a30ae2247c326203d2ac632"
+  },
+  {
+    "name": "V200_market_v30.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "711a2546823083fbfffaa74abe2121534a14d51d624d74c00719714545be50eb"
+  },
+  {
+    "name": "V200_market_v31.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "c5d5cc78ff376449746786c6d31fa2b1d5acae14ac154fd75dba26b1eafe1e3b"
+  },
+  {
+    "name": "V200_market_v32.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "50949f5f5d619a51bf500d2af2ffa3e783e81dd40152cf6091f47deefb3c8b73"
+  },
+  {
+    "name": "V200_market_v33.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "bed7c2f282e4ad3afa262233bbeb4c393c50a7c7c4ae03e5c291d281baebbe26"
+  },
+  {
+    "name": "V200_market_v34.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "ebb59f5134e3b4a50b8f2cda801d398914a9f3c0c6cd8563f71b245db2e95e58"
+  },
+  {
+    "name": "V200_market_v35.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "f42b16fb22663f18cf985cdb395b3288a57b440c1af5e1f757097ab2b6c91f87"
+  },
+  {
+    "name": "V200_market_v36.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "6686d21f4a9884c6f20888e852962e20cb72722e46684be3fe6a804aa969cf3c"
+  },
+  {
+    "name": "V200_market_v37.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "bdde786b8508990f10f7978d1ce0ffc9390c853777c5a580ce989c718b418331"
+  },
+  {
+    "name": "V200_market_v38.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "ce15d1197fce812ab3bdb1e62da4625878d43e4cd190e6fea1537b7d135e935b"
+  },
+  {
+    "name": "V200_market_v39.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "3ddaa2a0e1298c76e71fc378e5221603bc7e556411c22727281780a66ef06530"
+  },
+  {
+    "name": "V200_market_v40.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "b5028985544cabc6026f1cb3331283e729cc5f124e8d6056e28673417660473f"
+  },
+  {
+    "name": "V200_market_v5.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "1dc532165138dbd2cb949249b3ff4af43a2425e2d1e16f4ff4b2c2a7c681bde3"
+  },
+  {
+    "name": "V200_market_v6.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "99a505da0de85da293ecca04f23b8de180cbd048911f30fd1473b40f9577e380"
+  },
+  {
+    "name": "V200_market_v7.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "a916cb44e96756bc02824ca7e1a7cb669193e9307aa344f3aeb666756bde4871"
+  },
+  {
+    "name": "V200_market_v8.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "e08439d7956f6cae45a81686b02c27d4eb5f69b21ef3447bf64b54b251165223"
+  },
+  {
+    "name": "V200_market_v9.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "defc130551598d7f61cf56e29dbae2955b09e899ac789c0fd200e5bf5a29c3b6"
+  },
+  {
+    "name": "V200_monthly_target_audit.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "a8128884b8b7d39f4f591b4f43515dd49f24af180cd4365d2b21803acee9a1c7"
+  },
+  {
+    "name": "V200_position_retention.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "5ed68b26eae08ebc49653d627f416b79814b0d37300fe9dc1bc39f19cdb8838b"
+  },
+  {
+    "name": "V200_relative_model.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "b9db27487bed924101961b00ac382dba41dbf2eccfd315b228800f9d6503e182"
+  },
+  {
+    "name": "V200_return_priority.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "ab15a6a534861fe0ae52aa71510c4d9d6042028f6e9951cf3b9566d9af715ed2"
+  },
+  {
+    "name": "V200_risk_weighted.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "5fe7e162d0b77f5a2bf33769f2567eddd2b2483494b8ec8eeef7910034170a2c"
+  },
+  {
+    "name": "V200_structure_check.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "36c8a6c54f3485fa2983da820e82140849edf8de7d3b87373c8c87f972a13301"
+  },
+  {
+    "name": "V200_turnover_check.zip",
+    "status": "NOT_ACCEPTED",
+    "sha256": "765e6c7750e11143c82bde709dd05719dfeb700618f88f05ecdc3f02265340fe"
+  }
+]
