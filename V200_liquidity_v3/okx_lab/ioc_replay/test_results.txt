@@ -1,0 +1,18 @@
+test_changed (__main__.ReplayChecks.test_changed) ... ok
+test_cut (__main__.ReplayChecks.test_cut) ... ok
+test_exit4 (__main__.ReplayChecks.test_exit4) ... ok
+test_exit_partial (__main__.ReplayChecks.test_exit_partial) ... ok
+test_gaps (__main__.ReplayChecks.test_gaps) ... ok
+test_ioc (__main__.ReplayChecks.test_ioc) ... ok
+test_no_funding_imputation (__main__.ReplayChecks.test_no_funding_imputation) ... ok
+test_prefix_orders (__main__.ReplayChecks.test_prefix_orders) ... ok
+test_restart (__main__.ReplayChecks.test_restart) ... ok
+test_risk (__main__.ReplayChecks.test_risk) ... ok
+test_saved_outputs (__main__.ReplayChecks.test_saved_outputs) ... ok
+test_stale (__main__.ReplayChecks.test_stale) ... ok
+test_strict (__main__.ReplayChecks.test_strict) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 2.660s
+
+OK

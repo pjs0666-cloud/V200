@@ -1,0 +1,4 @@
+symbol,rows,unique,extra_rows,conflicts,first,last,internal_gaps,feather_overlap,beyond_feather,historic_new,public_overlap,replay_expected,replay_csv,replay_feather,replay_add_vs_feather,replay_new,replay_missing_csv,replay_missing_public
+BTC,315,270,45,0,2026-09-28T00:00:00+00:00,2026-12-26T16:00:00+00:00,0,264,6,0,270,84,72,66,6,0,12,0
+ETH,315,270,45,0,2026-09-28T00:00:00+00:00,2026-12-26T16:00:00+00:00,0,264,6,0,270,84,72,66,6,0,12,0
+SOL,315,270,45,0,2026-09-28T00:00:00+00:00,2026-12-26T16:00:00+00:00,0,264,6,0,270,84,72,66,6,0,12,0

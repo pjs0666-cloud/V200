@@ -1,0 +1,29 @@
+{
+  "run": "manual offline",
+  "utc": "2027-01-01T08:32:55.107703+00:00",
+  "plans": {
+    "gate58": "993656993fb0f508c327b5691dc92a5d62c19827fa5ea7684fa05d406f870a08",
+    "net58": "4fc118d0b6bc915fa345fe968dbf4a825d4565c820b8f7a41b445d419c36a094",
+    "pair58": "db6404b1e1f85b0e37dcb21652a057cadf3a9855f6c3a7b4dca751f143847a85"
+  },
+  "ledger": "07bdbbf0583334aa5a86e0f67c0e608d66f9d25709c7329eaf91a04f11007eab",
+  "symbols": 58,
+  "files": 290,
+  "net": -892.7810472159193,
+  "stats": {
+    "all": {
+      "count": 87,
+      "forecast": 0.004138913030975955,
+      "realized": -0.009590302213792208,
+      "error": -0.013729215244768165
+    },
+    "normal": {
+      "count": 85,
+      "forecast": 0.00413614464361425,
+      "realized": 0.0004949236916589764,
+      "error": -0.0036412209519552726
+    }
+  },
+  "max_gap": 0.0,
+  "approved": false
+}

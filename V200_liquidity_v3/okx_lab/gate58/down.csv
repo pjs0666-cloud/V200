@@ -1,0 +1,17 @@
+stage,side,high,n,net
+base,long,False,30,52.10190763100026
+base,long,True,189,-697.4046400690004
+base,short,False,52,253.87919379899913
+base,short,True,81,-312.48429694622916
+profit,long,False,8,17.03322281300011
+profit,long,True,134,-185.15281353812264
+profit,short,False,15,8.891735023521855
+profit,short,True,27,93.57562346832913
+agreement,long,False,7,5.4345484493566145
+agreement,long,True,114,-425.28335886765234
+agreement,short,False,12,18.610558801435698
+agreement,short,True,21,67.02653658264055
+all,long,False,0,0
+all,long,True,114,-432.93918091885143
+all,short,False,10,24.71787685322115
+all,short,True,0,0

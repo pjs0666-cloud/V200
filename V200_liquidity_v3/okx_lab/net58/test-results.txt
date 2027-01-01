@@ -1,0 +1,20 @@
+test_folds (__main__.Audit.test_folds) ... ok
+test_funding (__main__.Audit.test_funding) ... ok
+test_future (__main__.Audit.test_future) ... ok
+test_halt (__main__.Audit.test_halt) ... ok
+test_labels (__main__.Audit.test_labels) ... ok
+test_missing (__main__.Audit.test_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.910s
+
+OK
+pooled 23 8 -0.01183828997308288 0.02827815719490001
+specialist 23 7 -0.009371728086030803 0.053329816184999324
+dynamic 23 9 -0.007056861357704597 0.05076173336849932
+up 233 177.75122387557747
+mixed 270 -299.5731000829994
+down 352 -703.9078355852304
+early vs fixed 147 79 0.003899167735225056
+days >=3%,5% 0 0
+funding observed/estimated 0.1945045486516779 103.417325089

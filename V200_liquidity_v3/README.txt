@@ -1,0 +1,5 @@
+V200 liquidity V3 — research only. No private keys or orders.
+1. Run collect.py with Python 3.10+ on a network connected PC: python collect.py --top 100 --days 30 --bar 5m
+   For 1m use --bar 1m --out market_data_1m. This may require many public API requests. Confirm audit.csv completeness before training. Current-day universe selection is not historical point-in-time selection. Collector was mock-tested only; live access failed DNS here.
+2. Existing 4h experiment: pip install numpy pandas scikit-learn; python experiment.py "OKX_AI_Trading_Dashboard_V4.html" --out results
+   Requires original dashboard separately. Fixed prediction candidate eligibility to avoid requiring future target availability; selected trades with missing targets reported and excluded from return calculation (none in reported top configurations). 90 settings tested on reused sample. Cost assumptions 0.3/0.5%; actual funding, intrabar drawdown, contract rules and slippage not fully modeled. The new minute data is not yet connected to this 4h experiment. Not a live or production trading system.

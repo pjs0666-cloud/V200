@@ -1,0 +1,23 @@
+group,scenario,day,complete,end_equity,ret,hit,stop
+continuous,strict,2026-10-01,False,10000,0,,missing or duplicate schedule
+continuous,full8,2026-10-01,True,10020.69046962000,0.002069046962,0,
+continuous,full8,2026-10-02,True,9952.12531964000,-0.0068423578383017448875012166,0,
+continuous,full8,2026-10-03,True,9946.23663716000,-0.0005917009976129412686234802,0,
+continuous,full8,2026-10-04,False,9946.23663716000,0,,insufficient unlevered balance
+continuous,full4,2026-10-01,True,10013.00994555000,0.001300994555,0,
+continuous,full4,2026-10-02,True,9993.01970623500,-0.0019964265913751637020613845,0,
+continuous,full4,2026-10-03,True,9985.72047061000,-0.0007304334264892670616710002,0,
+continuous,full4,2026-10-04,False,9985.72047061000,0,,insufficient unlevered balance
+continuous,entry_half,2026-10-01,False,9999.54586540,-0.00004541346,,unsettled order half_rounded_down
+continuous,entry_zero,2026-10-01,False,10000.000000,0.000000,,unsettled order no_liquidity
+continuous,exit_half,2026-10-01,False,10024.85658310000,0.00248565831,,unsettled order half_rounded_down
+continuous,exit_zero,2026-10-01,False,10025.38014460000,0.00253801446,,unsettled order no_liquidity
+continuous,impact6,2026-10-01,False,10000.000000,0.000000,,unsettled order outside_limit
+conditional,strict,2026-10-01,False,10000,0,,missing or duplicate schedule
+conditional,full8,2026-10-01,True,10020.69046962000,0.002069046962,0,
+conditional,full4,2026-10-01,True,10013.00994555000,0.001300994555,0,
+conditional,entry_half,2026-10-01,False,9999.54586540,-0.00004541346,,unsettled order half_rounded_down
+conditional,entry_zero,2026-10-01,False,10000.000000,0.000000,,unsettled order no_liquidity
+conditional,exit_half,2026-10-01,False,10024.85658310000,0.00248565831,,unsettled order half_rounded_down
+conditional,exit_zero,2026-10-01,False,10025.38014460000,0.00253801446,,unsettled order no_liquidity
+conditional,impact6,2026-10-01,False,10000.000000,0.000000,,unsettled order outside_limit

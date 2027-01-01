@@ -1,0 +1,1 @@
+PASS manual offline / 290 source hashes / 58 symbols / 87 pairs / ledger and closing prices
